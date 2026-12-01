@@ -4,3 +4,8 @@ repos:
     hooks:
       - id: buildifier
         types: [bazel]
+  - repo: https://github.com/rbubley/mirrors-prettier
+    rev: v3.9.6
+    hooks:
+      - id: prettier
+        files: \.(yml|yaml|json)$
