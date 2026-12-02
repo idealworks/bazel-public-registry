@@ -1,0 +1,14 @@
+repos:
+  - repo: https://github.com/keith/pre-commit-buildifier
+    rev: 10.2.0
+    hooks:
+      - id: buildifier
+        types: [bazel]
+      - id: buildifier-lint
+        types: [bazel]
+        args: ["--mode=fix", "--warnings=-function-docstring,-module-docstring"]
+  - repo: https://github.com/rbubley/mirrors-prettier
+    rev: v3.9.6
+    hooks:
+      - id: prettier
+        files: \.(yml|yaml|json)$
