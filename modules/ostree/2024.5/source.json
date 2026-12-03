@@ -9,6 +9,6 @@
   "overlay": {
     "MODULE.bazel": "sha256-JGT0mC+oTgmu0c6Dc+ulKD9L3URx9dKcCuHcp9588QI=",
     "ext2fs/ext2_fs.h": "sha256-wwjUlkgZjR+pEUmNR/to9YUKFGzEAZR1jSIbmWPs9mg=",
-    "BUILD.bazel": "sha256-oo7MzCIeQy9FbWg+10qYM0nwJGpOMDlaq1cVA/rlDyM="
+    "BUILD.bazel": "sha256-ETiwTS+MueF0QBmiybHlZCdZtefvK0e+fyroS10sRQk="
   }
 }

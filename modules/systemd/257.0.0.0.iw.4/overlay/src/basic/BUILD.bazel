@@ -1,3 +1,5 @@
+load("@rules_cc//cc:defs.bzl", "cc_library")
+load("@rules_python//python:py_binary.bzl", "py_binary")
 load("//bzl:custom_generators.bzl", "generate_list_txt")
 
 py_binary(

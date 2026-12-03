@@ -1,3 +1,5 @@
+load("@rules_cc//cc:defs.bzl", "cc_binary", "cc_library")
+
 genrule(
     name = "cap_names_list_h",
     srcs = ["libcap/include/uapi/linux/capability.h"],

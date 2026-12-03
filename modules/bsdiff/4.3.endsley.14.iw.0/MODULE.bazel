@@ -4,3 +4,4 @@ module(
 )
 
 bazel_dep(name = "bzip2", version = "1.0.8.bcr.3")
+bazel_dep(name = "rules_cc", version = "0.2.20")

@@ -1,3 +1,4 @@
+load("@rules_cc//cc:defs.bzl", "cc_library")
 load("//bzl:custom_generators.bzl", "generate_list_txt")
 
 filegroup(
