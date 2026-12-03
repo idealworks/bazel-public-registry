@@ -7,8 +7,8 @@
     "bazel-modifications.patch": "sha256-JkThyS0UoIJZpp5LMNXJVmP2xG2I9+5eDPDYJCU3sjM="
   },
   "overlay": {
-    "MODULE.bazel": "sha256-rW2OK8MUchWu0pGgmn6+RzZIFkDdA4Xj8FViNmtPEEU=",
+    "MODULE.bazel": "sha256-02pwsRpVcO9V22NRD7Lx0I8Mcu6RRQiaB73B/tMEpkA=",
     "libglnx-config.h": "sha256-L4YmzywcajhTsG89AbiTP7qAivrpXNmAXBj/l4GSGMs=",
-    "BUILD.bazel": "sha256-0+oIH1UPRzO86AitNfu25NkEl39iYj7c4btYMZ5RXS4="
+    "BUILD.bazel": "sha256-6lm49ACHkDcr9wO2fIlhaJjDf6GHZSSOkwXVSWjI88E="
   }
 }

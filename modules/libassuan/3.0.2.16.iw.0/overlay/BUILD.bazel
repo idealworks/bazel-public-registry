@@ -1,3 +1,5 @@
+load("@rules_cc//cc:defs.bzl", "cc_binary", "cc_library")
+
 package(default_visibility = ["//visibility:public"])
 
 LIBASSUAN_VERSION = "3.0.2"
@@ -23,7 +25,7 @@ genrule(
         "src/w32-sock-nonce.inc.h",
     ],
     outs = ["src/assuan.h"],
-    cmd = "$(location :mkheader) linux-gnu $(location src/assuan.h.in) {} {} > $@".format(
+    cmd = "$(execpath :mkheader) linux-gnu $(execpath src/assuan.h.in) {} {} > $@".format(
         LIBASSUAN_VERSION,
         LIBASSUAN_VERSION_NUMBER,
     ),

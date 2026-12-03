@@ -1,3 +1,4 @@
+load("@rules_cc//cc:defs.bzl", "cc_library")
 load("//bzl:custom_generators.bzl", "generate_list_txt")
 
 filegroup(
@@ -28,7 +29,7 @@ genrule(
         ":audit_type_to_name_awk",
     ],
     outs = ["audit_type-to-name.h"],
-    cmd = "awk -f $(locations :audit_type_to_name_awk) $(location :audit_type_list_txt) > \"$@\"",
+    cmd = "awk -f $(execpaths :audit_type_to_name_awk) $(execpath :audit_type_list_txt) > \"$@\"",
 )
 
 cc_library(

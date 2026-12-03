@@ -3,8 +3,8 @@
   "integrity": "sha256-/bKqVygGJdl7ZQewr9hyOcMLG36mK+dj5MbeN3ms8QY=",
   "strip_prefix": "libassuan-e71eb3ec615e5c4a2dd8b5ecd068c3a9f6547a47",
   "overlay": {
-    "MODULE.bazel": "sha256-TdKSlrEpPsg0iZNZ/6VMOaQVPNmrHt3eMy6H532QWPY=",
+    "MODULE.bazel": "sha256-vj0zDk/QdhRdyT5Dnex5afvsTaSgw7hgFnEpqKmTWeg=",
     "src/config.h": "sha256-zeyFzuPS1DA5JFXXXuz3AFx5tiaFAox/nij5AU2Xwn4=",
-    "BUILD.bazel": "sha256-IgE8BNg3Je0RPsUYnnZFWBQvr6JfD9XN7l1nmRbOUqM="
+    "BUILD.bazel": "sha256-LmS6zs2fpppu64vodkBfucqvFgE1HpcjUDH98U519wM="
   }
 }

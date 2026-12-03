@@ -4,3 +4,4 @@ module(
 )
 
 bazel_dep(name = "glib", version = "2.82.2.bcr.11")
+bazel_dep(name = "rules_cc", version = "0.2.20")
