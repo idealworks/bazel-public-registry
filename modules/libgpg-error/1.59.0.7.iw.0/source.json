@@ -5,6 +5,6 @@
   "overlay": {
     "MODULE.bazel": "sha256-VAqYJOaImikVyt6VHQ0Bf7IgQ2FquTj+1F/856n5JU4=",
     "config.h.in": "sha256-zk/LrbyX+kfnz7AIzn2rnNRunYoYu4SArDMCmnixbso=",
-    "BUILD.bazel": "sha256-SPszaxyWVZfrdKCDHPtfy/icMvLS+IaER9g3p0uXIcI="
+    "BUILD.bazel": "sha256-0o9uuhxGPSNgMfFQ9hqIz0vAho3W+NVZE9aJowGTcHM="
   }
 }

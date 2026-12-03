@@ -4,6 +4,6 @@
   "strip_prefix": "libcap-2.59",
   "overlay": {
     "MODULE.bazel": "sha256-UwWl+Qx7Sd2icYWIC4wU3nkQlHtokCwggjIO/P8Q9io=",
-    "BUILD.bazel": "sha256-u1LF13/4ATW3RxUmWK0dWlV4VDQx3zJqwZi3mKRwjiM="
+    "BUILD.bazel": "sha256-0OKvbJeFv+EA2hBv0Av5otqNJV7VTgGK8/NDmBUbVoM="
   }
 }

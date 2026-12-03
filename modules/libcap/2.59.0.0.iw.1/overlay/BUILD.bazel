@@ -4,7 +4,7 @@ genrule(
     name = "cap_names_list_h",
     srcs = ["libcap/include/uapi/linux/capability.h"],
     outs = ["cap_names.list.h"],
-    cmd = """perl -e 'while ($$l=<>) { if ($$l =~ /^\\#define\\s+(CAP[_A-Z]+)\\s+([0-9]+)\\s*$$/) { $$token = $$1; $$value = $$2; $$token =~ tr/A-Z/a-z/; print \"{\\\"$$token\\\", $$value},\\n"; } }' $(location libcap/include/uapi/linux/capability.h) | grep -Fv 0x > $@""",
+    cmd = """perl -e 'while ($$l=<>) { if ($$l =~ /^\\#define\\s+(CAP[_A-Z]+)\\s+([0-9]+)\\s*$$/) { $$token = $$1; $$value = $$2; $$token =~ tr/A-Z/a-z/; print \"{\\\"$$token\\\", $$value},\\n"; } }' $(execpath libcap/include/uapi/linux/capability.h) | grep -Fv 0x > $@""",
 )
 
 cc_binary(
@@ -24,7 +24,7 @@ cc_binary(
 genrule(
     name = "cap_names_h",
     outs = ["cap_names.h"],
-    cmd = "$(location _makenames) > $@",
+    cmd = "$(execpath _makenames) > $@",
     tools = [":_makenames"],
 )
 

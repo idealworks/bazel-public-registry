@@ -39,7 +39,7 @@ genrule(
     name = "filesystems_gperf_h",
     srcs = ["filesystems-gperf.gperf"],
     outs = ["filesystems-gperf.h"],
-    cmd = "./$(location @gperf//:gperf) $(location filesystems-gperf.gperf) > \"$@\"",
+    cmd = "./$(execpath @gperf//:gperf) $(execpath filesystems-gperf.gperf) > \"$@\"",
     tools = ["@gperf"],
 )
 
@@ -47,7 +47,7 @@ genrule(
     name = "filesystems_switch_case_h",
     srcs = ["filesystems-gperf.gperf"],
     outs = ["filesystem-switch-case.h"],
-    cmd = "./$(location :generate_filesystem_switch_case_py) $(location filesystems-gperf.gperf) > \"$@\"",
+    cmd = "./$(execpath :generate_filesystem_switch_case_py) $(execpath filesystems-gperf.gperf) > \"$@\"",
     tools = [":generate_filesystem_switch_case_py"],
 )
 
@@ -55,7 +55,7 @@ genrule(
     name = "filesystems_list_h",
     srcs = ["filesystems-gperf.gperf"],
     outs = ["filesystem-list.h"],
-    cmd = "./$(location :generate_filesystem_list_py) $(location filesystems-gperf.gperf) > \"$@\"",
+    cmd = "./$(execpath :generate_filesystem_list_py) $(execpath filesystems-gperf.gperf) > \"$@\"",
     tools = [":generate_filesystem_list_py"],
 )
 
@@ -123,7 +123,7 @@ ALL_ITEMS = {
     name = "{}_gperf_gperf".format(name),
     srcs = [":{}_list_txt".format(name)],
     outs = ["{}-from-name.gperf".format(name)],
-    cmd = "./$(location //:generate_gperfs) {} {} $(location :{}_list_txt) > \"$@\"".format(
+    cmd = "./$(execpath //:generate_gperfs) {} {} $(execpath :{}_list_txt) > \"$@\"".format(
         val["name"],
         val["prefix"],
         name,
@@ -135,7 +135,7 @@ ALL_ITEMS = {
     name = "{}_from_name_h".format(name),
     srcs = [":{}_gperf_gperf".format(name)],
     outs = ["{}-from-name.h".format(name)],
-    cmd = "./$(location @gperf//:gperf) -L ANSI-C -t --ignore-case -N lookup_{} -H hash_{}_name -p -C $(location :{}_gperf_gperf) > \"$@\"".format(
+    cmd = "./$(execpath @gperf//:gperf) -L ANSI-C -t --ignore-case -N lookup_{} -H hash_{}_name -p -C $(execpath :{}_gperf_gperf) > \"$@\"".format(
         val["name"],
         name,
         name,
@@ -150,7 +150,7 @@ ALL_ITEMS = {
         ":{}_to_name_awk".format(name),
     ],
     outs = ["{}-to-name.h".format(name)],
-    cmd = "awk -f $(locations :{}_to_name_awk) $(location :{}_list_txt) > \"$@\"".format(name, name),
+    cmd = "awk -f $(execpaths :{}_to_name_awk) $(execpath :{}_list_txt) > \"$@\"".format(name, name),
 ) for name in ALL_ITEMS.keys()]
 
 cc_library(
